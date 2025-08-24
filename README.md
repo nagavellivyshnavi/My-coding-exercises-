@@ -1,2 +1,2 @@
-# My-coding-exercises-
-All coding exercises like python ,c and so on
+My-coding-exercises
+python programs and projects
