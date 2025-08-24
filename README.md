@@ -1,2 +1,2 @@
-My-coding-exercises
+My-python-coding-exercises
 python programs and projects
